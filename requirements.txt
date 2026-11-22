@@ -1,0 +1,8 @@
+paho-mqtt
+python-telegram-bot
+mysql-connector-python
+python-dotenv
+pandas
+numpy
+matplotlib
+scikit-learn
