@@ -44,3 +44,5 @@ agribot/
 ## Security
 Passwords, the Telegram bot token and other secrets are stored only in `.env`,
 which is listed in `.gitignore` and is never uploaded to GitHub.
+## Day 2 update
+Practised Git and GitHub: configuration, commits and push.
